@@ -184,5 +184,5 @@ Run notebooks in order for a given feature set:
 
 - **Backtest results**: `code/backtesting/result/backtest_results_final.xlsx`
 - **Basket-level detail**: per-split Excel files (`val`, `test`, `holdout`)
-- **Model performance**: `single_model_performance.csv`, `top_combo_model_performance.csv`
 - **Cross-validation checks**: `crosscheck_comparison_final.xlsx`
+- **Model performance**: `single_model_performance.csv`, `top_combo_model_performance.csv`
